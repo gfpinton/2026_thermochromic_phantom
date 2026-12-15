@@ -1,0 +1,30 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.spl
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Local class file (download from CTAN for elsarticle submission)
+elsarticle.cls
+
+# Large archives and raw data
+*.zip
+deliverable_lesions/
+
+# Original Word document
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PDF outputs (regenerate from source)
+*.pdf
+
+# Manuscript source is not distributed here
+*.tex
